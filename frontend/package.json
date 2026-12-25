@@ -34,8 +34,8 @@
     "url": "^0.11.0"
   },
   "scripts": {
-    "start": "node init && PORT=3000 react-app-rewired start",
-    "build": "node init && react-app-rewired build",
+    "start": "node initiate && PORT=3000 react-app-rewired start",
+    "build": "node initiate && react-app-rewired build",
     "test": "react-app-rewired test",
     "eject": "react-scripts eject"
   },
